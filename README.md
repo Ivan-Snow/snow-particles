@@ -101,7 +101,7 @@ MIT License — используй, форкай, улучшай на здоро
 ## ☕ Поддержать автора
 
 Если расширение тебе нравится — можешь угостить автора кофе:
-👉 **[pay.cloudtips.ru/p/42d39847](https://pay.cloudtips.ru/p/42d39847)**
+👉 **[pay.cloudtips.ru/p/42d39847]([https://pay.cloudtips.ru/p/42d39847](https://tips.yandex.ru/guest/payment/4057086))**
 
 ## 🐛 Нашёл баг?
 
