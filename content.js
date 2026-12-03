@@ -653,7 +653,7 @@
             </div>
 
             <div style="padding: 12px 18px; border-top: 1px solid var(--border-color); background: rgba(0,0,0,0.3); display: flex; flex-direction: column; gap: 8px; flex-shrink: 0;">
-                <a href="https://pay.cloudtips.ru/p/42d39847" target="_blank" style="display: block; text-align: center; background: #ff9800; color: #000; text-decoration: none; padding: 10px; border-radius: 8px; font-weight: bold; font-size: 13px; transition: 0.2s; border: 1px solid transparent;" data-i18n="supportAuthor">❤️ Поддержать автора</a>
+                <a href="https://tips.yandex.ru/guest/payment/4057086" target="_blank" style="display: block; text-align: center; background: #ff9800; color: #000; text-decoration: none; padding: 10px; border-radius: 8px; font-weight: bold; font-size: 13px; transition: 0.2s; border: 1px solid transparent;" data-i18n="supportAuthor">❤️ Поддержать автора</a>
             </div>
 
         </div>
