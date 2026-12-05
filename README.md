@@ -3,7 +3,7 @@
 Красивое расширение для Chrome, добавляющее реалистичный снегопад (и не только) на любые сайты. 
 С эффектами накопления снега на земле, снегоуборочной техникой (КамАЗ), новогодними украшениями и полной кастомизацией.
 
-![Preview]([https://via.placeholder.com/800x400?text=Snow+Particles+Preview](https://raw.githubusercontent.com/Ivan-Snow/snow-particles/refs/heads/main/QR6o0_OGpwyFN-gTJq-b8jlVvH7uKcZ5Ha2acmXIpgt3UnfvNaVM4wQvo-y9m2pEgeFGQU6rBLw02zpEN37UiWTgkjcaVw.jpg))
+![Preview](https://via.placeholder.com/800x400?text=Snow+Particles+Preview](https://raw.githubusercontent.com/Ivan-Snow/snow-particles/refs/heads/main/QR6o0_OGpwyFN-gTJq-b8jlVvH7uKcZ5Ha2acmXIpgt3UnfvNaVM4wQvo-y9m2pEgeFGQU6rBLw02zpEN37UiWTgkjcaVw.jpg)](https://postimg.cc/2VMvtPyL)
 
 ## ✨ Возможности
 
