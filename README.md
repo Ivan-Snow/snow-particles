@@ -52,9 +52,12 @@ snow-particles/
 ├── manifest.json          # Конфигурация расширения (Manifest V3)
 ├── content.js             # Основной скрипт (частицы, физика, UI)
 ├── background.js          # Фоновый скрипт (обработка кликов)
-├── popup.html             # Иконка в панели (опционально)
 ├── images/
 │   └── icon.png           # Иконка 128x128
+├── icons/
+│   └── icon16.png         # Иконки для бразера
+│   └── icon48.png
+│   └── icon128.png 
 └── README.md              # Этот файл
 ```
 
